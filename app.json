@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "나를 담다",
+    "slug": "nareul-damda-rn-client",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "nareul-damda",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nareuldamda.app"
+    },
+    "android": {
+      "package": "com.nareuldamda.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
